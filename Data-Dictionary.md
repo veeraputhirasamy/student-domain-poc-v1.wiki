@@ -1,3 +1,4 @@
+| Student-Table |
 | columnname | initialVersion | datatype | Description |
 | --- | --- | --- | --- |
 | SCHOOLID | 0.0 | Number(10,0) | The School_Number of the associated Schools record |
@@ -7,7 +8,7 @@
 | MiddleName | 0.0 | Varchar(50) | Students middle name |
 | ClassYear | 0.0 | Number(10,0) | Stores the calculated graduation class year |
 | State | 0.0 | Varchar(2) | State element of address |
-| School | 0.0 | Number(10,0) | Stores the School name |
+| School | 0.0 | Varchar(50) | Stores the School name |
 | Counsellor | 0.0 | Varchar(50) | Stores the CounsellerID, CounsellorName |
 | District | 0.0 | Varchar(50) | Stores the DistrictID, DistrictName |
 | Group | 0.0 | Varchar(50) | Stores the GroupID, GroupName |
