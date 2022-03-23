@@ -1,7 +1,7 @@
 ## Student-Table
 | columnname | initialVersion | datatype | Description |
 | --- | --- | --- | --- |
-| SCHOOL#<schoolid> | 0.0 | Number(10,0) | The School_Number of the associated Schools record. |
+| SCHOOL#schoolid | 0.0 | Number(10,0) | The School_Number of the associated Schools record. |
 | STUDENT#<studentid> | 0.0 | Number(10,0) | The student user ID for logging in to PowerSchool Parent. Indexed |
 | firstName | 0.0 | Varchar(50) | Students first name. |
 | lastName | 0.0 | Varchar(50) | Students last name. |
