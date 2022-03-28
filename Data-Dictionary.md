@@ -5,7 +5,6 @@
 | ``` STUDENT#${NID} ``` | 0.0 | Varchar(20) | The student user ID for logging in to PowerSchool Parent. Indexed |
 | ``` TEST#${testType} ``` | 0.0 | Varchar(20) | The student user ID for logging in to PowerSchool Parent. Indexed |
 | ``` SCHOOL#${school.id}#STUDENTSTATUS#${studentStatus} ``` | 0.0 | Varchar(50) | The student user ID for logging in to PowerSchool Parent. Indexed |
-
 | studentId | 0.0 | Varchar(50) | Students first name. |
 | districtId | 0.0 | Varchar(50) | Students first name. |
 | districtName | 0.0 | Varchar(50) | Students first name. |
@@ -29,7 +28,6 @@
 | MD | 0.0 | Varchar(20) | test score modified time |
 | ET | 0.0 | Varchar(20) | entity type eg: student, testscore |
 | NID | 0.0 | Varchar(20) | naviance student id |
-
 | testName | 0.0 | Varchar(50) | stores student scores. |
 | testType | 0.0 | Varchar(50) | Stores the Test Type Ex: SAT_V2. |
 | testDate | 0.0 | Varchar(50) | Stores The date the test was conducted in YYYY-MM-DD or YYYY-MM format. |
