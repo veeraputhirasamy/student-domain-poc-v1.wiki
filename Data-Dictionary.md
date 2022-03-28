@@ -16,9 +16,8 @@
 | classYear | 0.0 | Number(10,0) | Stores the calculated graduation class year. |
 | state | 0.0 | Varchar(2) | State element of address. |
 | school | 0.0 | Varchar(50) | Stores the School name. |
-| counsellorId | 0.0 | Varchar(50) | Stores the CounsellerID, CounsellorName. |
-| counsellorName | 0.0 | Varchar(50) | Stores the CounsellerID, CounsellorName. |
-| district | 0.0 | Varchar(50) | Stores the DistrictID, DistrictName. |
+| counsellorId | 0.0 | Varchar(50) | Stores the CounsellerID. |
+| counsellorName | 0.0 | Varchar(50) | Stores the CounsellorName. |
 | group | 0.0 | Varchar(50) | Stores the GroupID, GroupName. |
 | DOB | 0.0 | Date | Date of birth. |
 | ethnicity | 0.0 | Varchar(20) | Heritage background of a student. The codes assigned here are stored in the Gen Table [6] Cat=Ethnicity. These are set in school setup. |
@@ -32,4 +31,3 @@
 | testType | 0.0 | Varchar(50) | Stores the Test Type Ex: SAT_V2. |
 | testDate | 0.0 | Varchar(50) | Stores The date the test was conducted in YYYY-MM-DD or YYYY-MM format. |
 | score | 0.0 | Object | Stores the student test score { "math": 700,"verbal": 700,"total": 1400} |
-
