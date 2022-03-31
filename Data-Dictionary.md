@@ -5,7 +5,7 @@
 | ``` SK  ``` | 0.0 | String | The student user ID for logging in to PowerSchool Parent. ``` STUDENT#${NID} ``` |
 | ``` GSI1PK ``` | 0.0 | String | Stores student user ID for logging in to PowerSchool Parent. ``` STUDENT#${NID} ``` |
 | ``` GSI1SK ``` | 0.0 | String | Stores Students testType associated Schools record. ``` TEST#${testType} ```|
-| ``` GSI2PK ``` | 0.0 | String | The School_Number along with studentstaus of the associated Schools record. ``` SCHOOL#${school.id}#STUDENTSTATUS#${studentStatus} ```|
+| ``` GSI2PK ``` | 0.0 | String | The School_Number along with studentstaus of the associated Schools record. ``` SCHOOL#${schoolid}#STUDENTSTATUS#${studentStatus} ```|
 | ``` GSI2SK ``` | 0.0 | String | Stores student user ID for logging in to PowerSchool Parent. ``` STUDENT#${NID} ``` |
 | studentId | 0.0 | String | stores the studentid |
 | districtId | 0.0 | String | stores the districtId |
