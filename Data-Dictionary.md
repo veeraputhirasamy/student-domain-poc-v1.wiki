@@ -1,7 +1,7 @@
 ## Student-Table
 | columnname | initialVersion | datatype | Description |
 | --- | --- | --- | --- |
-| ``` PK - SCHOOL#${schoolid}#CLASSYEAR#${classYear}#STUDENTSTATUS#${studentStatus} ``` | 0.0 | Varchar(50) | The School_Number along with classyear and studentstaus of the associated Schools record. |
+| ``` PK ``` - SCHOOL#${schoolid}#CLASSYEAR#${classYear}#STUDENTSTATUS#${studentStatus}  | 0.0 | Varchar(50) | The School_Number along with classyear and studentstaus of the associated Schools record. |
 | ``` SK - STUDENT#${NID} ``` | 0.0 | Varchar(20) | The student user ID for logging in to PowerSchool Parent |
 | ``` GSI1SK - TEST#${testType} ``` | 0.0 | Varchar(20) | The student | Students testType associated Schools record. |
 | ``` GSI2PK - SCHOOL#${school.id}#STUDENTSTATUS#${studentStatus} ``` | 0.0 | Varchar(50) | The School_Number along with studentstaus of the associated Schools record. |
