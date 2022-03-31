@@ -1,6 +1,6 @@
 ## Student-Table
 | columnname | initialVersion | datatype | Description |
-| :--- | :---: | :---: | ---: |
+| :--- | :---: | :---: | :--- |
 | ``` PK  ``` | 0.0 | String | The School_Number along with classyear and studentstaus of the associated Schools record. ``` SCHOOL#${schoolid}#CLASSYEAR#${classYear}#STUDENTSTATUS#${studentStatus} ``` |
 | ``` SK  ``` | 0.0 | String | The student user ID for logging in to PowerSchool Parent. ``` STUDENT#${NID} ``` |
 | ``` GSI1PK ``` | 0.0 | String | Stores student user ID for logging in to PowerSchool Parent. ``` STUDENT#${NID} ``` |
@@ -33,7 +33,7 @@
 ## Student-Test-Score-Table
 
 | columnname | initialVersion | datatype | Description |
-| :--- | :---: | :---: | ---: |
+| :--- | :---: | :---: | :--- |
 | ``` PK  ``` | 0.0 | String | The School_Number along with classyear and studentstaus of the associated Schools record. ``` SCHOOL#${schoolid}#CLASSYEAR#${classYear}#STUDENTSTATUS#${studentStatus} ```|
 | ``` SK  ``` | 0.0 | String | The student user ID for logging in to PowerSchool Parent. ``` STUDENT#${NID}  ``` |
 | ``` GSI1PK ``` | 0.0 | String | Stores student user ID for logging in to PowerSchool Parent. ``` STUDENT#${NID} ``` |
